@@ -22,7 +22,7 @@ export function Hero() {
           </h1>
           
           <p className="mb-10 text-lg text-muted-foreground sm:text-xl max-w-2xl font-medium">
-            Aluguel de tambores práticos para pequenos entulhos. Entregamos e buscamos na sua obra com agilidade e o melhor preço.
+            Pequenas reformas, zero estresse com a sujeira. Entregamos e buscamos tambores práticos na sua casa, obra ou apartamento. Agendou, chegou!
           </p>
           
           <div className="flex flex-col gap-4 sm:flex-row w-full sm:w-auto">
