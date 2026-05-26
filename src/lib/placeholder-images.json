@@ -1,3 +1,16 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-debris",
+      "description": "Construction debris in a clean environment",
+      "imageUrl": "https://picsum.photos/seed/coletagyn1/800/600",
+      "imageHint": "construction debris"
+    },
+    {
+      "id": "drums-service",
+      "description": "Worker with blue and orange metal drums",
+      "imageUrl": "https://picsum.photos/seed/coletagyn2/600/400",
+      "imageHint": "industrial drums"
+    }
+  ]
 }
