@@ -1,60 +1,69 @@
 import React from 'react';
 import { Package, Timer, PiggyBank, Truck } from 'lucide-react';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 
 const features = [
   {
     title: "Cabe em qualquer lugar",
     description: "Ideal para calçadas apertadas e garagens, diferente de caçambas gigantes que ocupam muito espaço.",
     icon: Package,
-    color: "text-primary",
+    color: "bg-primary/10 text-primary",
+    blobColor: "bg-primary/5",
   },
   {
     title: "Preço Justo",
     description: "Economize de verdade! Pague apenas pelo volume de pequenos entulhos sem taxas abusivas.",
     icon: PiggyBank,
-    color: "text-accent",
+    color: "bg-accent/10 text-accent",
+    blobColor: "bg-accent/5",
   },
   {
     title: "Agilidade Máxima",
     description: "Pediu, chegou. Coleta e entrega rápida para você não parar o serviço e manter a obra limpa.",
     icon: Timer,
-    color: "text-primary",
+    color: "bg-primary/10 text-primary",
+    blobColor: "bg-primary/5",
   },
   {
     title: "Destino Correto",
     description: "Buscamos e levamos seu entulho para o descarte ecológico certificado. Sustentabilidade garantida.",
     icon: Truck,
-    color: "text-accent",
+    color: "bg-accent/10 text-accent",
+    blobColor: "bg-accent/5",
   },
 ];
 
 export function Features() {
   return (
-    <section className="bg-white py-20">
+    <section className="relative py-24 bg-white">
       <div className="container mx-auto px-4">
-        <div className="mb-12 text-center">
-          <h2 className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
-            Por que escolher nossos tambores?
+        <div className="mb-20 text-center max-w-2xl mx-auto">
+          <h2 className="text-4xl font-extrabold tracking-tight text-foreground sm:text-5xl mb-6">
+            A solução inteligente para sua reforma
           </h2>
-          <p className="mt-4 text-lg text-muted-foreground">
-            A solução inteligente para quem quer praticidade e economia na reforma.
+          <p className="text-lg text-muted-foreground font-medium">
+            Esqueça as caçambas rígidas e caras. Nossos tambores se adaptam ao fluxo da sua obra.
           </p>
         </div>
         
-        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="flex flex-col gap-12 sm:gap-24">
           {features.map((feature, index) => (
-            <Card key={index} className="border-none shadow-md hover:shadow-lg transition-shadow bg-background/50">
-              <CardHeader>
-                <div className={`mb-4 flex h-12 w-12 items-center justify-center rounded-lg bg-white shadow-sm ${feature.color}`}>
-                  <feature.icon className="h-6 w-6" />
+            <div 
+              key={index} 
+              className={`flex flex-col md:flex-row items-center gap-8 ${index % 2 !== 0 ? 'md:flex-row-reverse' : ''}`}
+            >
+              <div className="relative flex-1 flex justify-center">
+                <div className={`organic-shape w-64 h-64 sm:w-80 sm:h-80 ${feature.blobColor} absolute animate-float`} />
+                <div className={`relative z-10 w-24 h-24 sm:w-32 sm:h-32 flex items-center justify-center rounded-3xl ${feature.color} shadow-sm backdrop-blur-sm`}>
+                  <feature.icon className="h-10 w-10 sm:h-14 sm:w-14" />
                 </div>
-                <CardTitle className="text-xl font-bold">{feature.title}</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-muted-foreground">{feature.description}</p>
-              </CardContent>
-            </Card>
+              </div>
+              <div className="flex-1 text-center md:text-left">
+                <h3 className="text-2xl sm:text-3xl font-extrabold mb-4 text-foreground">{feature.title}</h3>
+                <p className="text-lg text-muted-foreground leading-relaxed max-w-md mx-auto md:mx-0">
+                  {feature.description}
+                </p>
+              </div>
+            </div>
           ))}
         </div>
       </div>

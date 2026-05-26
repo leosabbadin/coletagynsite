@@ -6,37 +6,43 @@ export function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="bg-background border-t py-12">
-      <div className="container mx-auto px-4">
-        <div className="flex flex-col items-center justify-between gap-8 md:flex-row">
+    <footer className="relative bg-background pt-24 pb-12 overflow-hidden">
+      {/* Decorative Blob */}
+      <div className="blob w-64 h-64 bg-primary/10 -bottom-20 right-0" />
+      
+      <div className="container mx-auto px-6">
+        <div className="flex flex-col items-center justify-between gap-12 md:flex-row pb-12 border-b border-primary/10">
           <div className="text-center md:text-left">
-            <span className="text-2xl font-bold tracking-tighter">
+            <span className="text-3xl font-black tracking-tighter">
               <span className="text-primary">COLETA</span>{' '}
               <span className="text-accent">GYN</span>
             </span>
-            <p className="mt-2 text-muted-foreground font-medium">
-              Pequenos entulhos, grandes soluções!
+            <p className="mt-4 text-lg text-muted-foreground font-bold italic">
+              "Pequenos entulhos, grandes soluções!"
             </p>
           </div>
           
-          <div className="flex flex-col items-center gap-4 md:items-end">
-            <p className="text-sm font-semibold text-primary">
-              Atendemos toda Goiânia e região metropolitana.
+          <div className="flex flex-col items-center gap-6 md:items-end">
+            <p className="text-sm font-black text-primary tracking-widest uppercase bg-primary/5 px-4 py-2 rounded-full">
+              Goiânia e Região Metropolitana
             </p>
             <a 
               href={WHATSAPP_LINK} 
               target="_blank" 
               rel="noopener noreferrer"
-              className="flex items-center gap-2 font-bold text-accent hover:underline"
+              className="flex items-center gap-3 text-2xl font-black text-accent hover:text-accent/80 transition-colors"
             >
-              <WhatsAppIcon className="h-5 w-5" />
+              <div className="bg-accent/10 p-2 rounded-xl">
+                <WhatsAppIcon className="h-6 w-6" />
+              </div>
               (62) 99272-3700
             </a>
           </div>
         </div>
         
-        <div className="mt-12 border-t pt-8 text-center text-sm text-muted-foreground">
+        <div className="mt-12 text-center text-sm font-medium text-muted-foreground/60">
           <p>© {year} Coleta GYN Pro. Todos os direitos reservados.</p>
+          <p className="mt-2 text-[10px] uppercase tracking-[0.2em]">Sustentabilidade e Praticidade para sua Reforma</p>
         </div>
       </div>
     </footer>

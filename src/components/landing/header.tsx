@@ -6,21 +6,21 @@ export function Header() {
   const WHATSAPP_LINK = "https://wa.me/5562992723700";
 
   return (
-    <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container mx-auto flex h-16 items-center justify-between px-4">
+    <header className="fixed top-0 z-50 w-full px-4 py-4">
+      <div className="container mx-auto flex h-16 items-center justify-between px-6 rounded-full bg-white/70 backdrop-blur-md border border-white/20 shadow-sm">
         <div className="flex items-center gap-2">
-          <span className="text-2xl font-bold tracking-tighter">
+          <span className="text-xl font-bold tracking-tighter sm:text-2xl">
             <span className="text-primary">COLETA</span>{' '}
             <span className="text-accent">GYN</span>
           </span>
         </div>
         
         <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer">
-          <Button variant="outline" size="sm" className="hidden sm:flex border-primary text-primary hover:bg-primary/10">
+          <Button className="pill-button bg-primary text-white hover:bg-primary/90 hidden sm:flex">
             <WhatsAppIcon className="mr-2 h-4 w-4" />
             Falar com Atendente
           </Button>
-          <Button size="icon" variant="outline" className="flex sm:hidden border-primary text-primary">
+          <Button size="icon" className="pill-button bg-primary text-white sm:hidden">
             <WhatsAppIcon className="h-5 w-5" />
           </Button>
         </a>
