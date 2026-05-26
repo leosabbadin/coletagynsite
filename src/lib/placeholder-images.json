@@ -11,6 +11,12 @@
       "description": "Worker with blue and orange metal drums",
       "imageUrl": "https://picsum.photos/seed/coletagyn2/600/400",
       "imageHint": "industrial drums"
+    },
+    {
+      "id": "truck-3d",
+      "description": "3D rendered construction truck for Coleta GYN",
+      "imageUrl": "https://raw.githubusercontent.com/leosabbadin/coletagynimagens/a46147d652daff171af96b4384188609327eeecd/Gemini_Generated_Image_xjkvjgxjkvjgxjkv.png",
+      "imageHint": "truck construction"
     }
   ]
 }

@@ -1,9 +1,10 @@
+
 import React from 'react';
 import { MessageSquare, Container, Trash2 } from 'lucide-react';
 
 export function Steps() {
   return (
-    <section className="relative py-24 bg-primary overflow-hidden">
+    <section className="relative py-24 bg-primary overflow-visible">
       {/* Decorative Blobs */}
       <div className="blob animate-float w-80 h-80 bg-accent -top-20 -right-20 opacity-30" />
       <div className="blob animate-float-slow w-64 h-64 bg-white/10 bottom-0 -left-10" />
@@ -50,7 +51,7 @@ export function Steps() {
             </div>
             
             {/* Step 3 */}
-            <div className="relative flex items-start gap-8 group">
+            <div className="relative flex items-start gap-8 group pb-20">
               <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-2xl bg-white text-primary text-2xl font-black shadow-xl z-10 group-hover:scale-110 transition-transform">
                 3
               </div>
@@ -63,6 +64,16 @@ export function Steps() {
             </div>
           </div>
         </div>
+      </div>
+
+      {/* 3D Truck Image Overlap - Positioned between blue and white bars */}
+      <div className="absolute -bottom-24 right-[-5%] w-72 sm:w-96 md:w-[500px] z-30 pointer-events-none drop-shadow-[0_35px_60px_rgba(0,0,0,0.5)]">
+        <img 
+          src="https://raw.githubusercontent.com/leosabbadin/coletagynimagens/a46147d652daff171af96b4384188609327eeecd/Gemini_Generated_Image_xjkvjgxjkvjgxjkv.png"
+          alt="Caminhão Coleta GYN 3D"
+          className="w-full h-auto transform rotate-[-2deg] transition-transform duration-700 hover:rotate-0 hover:scale-105"
+          data-ai-hint="truck construction"
+        />
       </div>
 
       {/* Organic Wave Top */}
