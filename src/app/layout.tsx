@@ -3,7 +3,7 @@ import './globals.css';
 
 export const metadata: Metadata = {
   title: 'Coleta GYN - Pequenos Entulhos',
-  description: 'Aluguel de tambores para obras e reformas em Goiânia e Região Metropolitana. A solução rápida e barata para seu entulho.',
+  description: 'Aluguel de tambores para obras e reformas em Goiânia e Aparecida. A solução rápida e barata para seu entulho.',
 };
 
 export default function RootLayout({

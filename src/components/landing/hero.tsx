@@ -14,11 +14,11 @@ export function Hero() {
       <div className="container mx-auto px-4 relative z-10">
         <div className="flex flex-col items-center text-center">
           <div className="mb-6 inline-flex items-center rounded-full bg-primary/10 px-6 py-2 text-sm font-bold text-primary border border-primary/20 animate-bounce-subtle">
-            🚀 Atendimento em Goiânia e Região
+            🚀 Atendimento em Goiânia e Aparecida
           </div>
           
           <h1 className="mb-6 text-5xl font-extrabold tracking-tight text-foreground sm:text-6xl lg:text-7xl max-w-4xl leading-[1.1]">
-            Sua obra em Goiânia livre de entulhos <span className="text-primary block sm:inline">sem dor de cabeça.</span>
+            Sua obra em Goiânia e Aparecida livre de entulhos <span className="text-primary block sm:inline">sem dor de cabeça.</span>
           </h1>
           
           <p className="mb-10 text-lg text-muted-foreground sm:text-xl max-w-2xl font-medium">

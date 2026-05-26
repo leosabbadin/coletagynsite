@@ -26,7 +26,7 @@ export default function Home() {
               Limpe sua obra ainda hoje!
             </h2>
             <p className="mb-10 text-lg text-muted-foreground max-w-xl mx-auto font-medium">
-              Sua obra em Goiânia livre de entulhos sem dor de cabeça. Atendimento rápido pelo WhatsApp.
+              Sua obra em Goiânia e Aparecida livre de entulhos sem dor de cabeça. Atendimento rápido pelo WhatsApp.
             </p>
             <a 
               href={WHATSAPP_LINK} 

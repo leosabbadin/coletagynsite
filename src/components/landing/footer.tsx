@@ -38,7 +38,7 @@ export function Footer() {
           
           <div className="flex flex-col items-center gap-6 md:items-end">
             <p className="text-sm font-black text-primary tracking-widest uppercase bg-primary/5 px-4 py-2 rounded-full">
-              Goiânia e Região Metropolitana
+              Goiânia e Aparecida
             </p>
             <a 
               href={WHATSAPP_LINK} 

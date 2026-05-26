@@ -19,7 +19,7 @@ export default function AdminCopyPage() {
     companyName: "COLETA GYN - Pequenos Entulhos",
     slogan: "Pequenos entulhos, grandes soluções!",
     serviceDescription: "Locação de tambores para obras, reformas e limpezas. Uma alternativa mais barata, prática e que ocupa menos espaço que uma caçamba tradicional.",
-    serviceArea: "Goiânia e Região Metropolitana",
+    serviceArea: "Goiânia e Aparecida",
     conversionGoal: "Fazer o usuário clicar no botão do WhatsApp",
     targetAudience: "Pedreiros, empreiteiros e donos de casa fazendo pequenas reformas",
     languageStyle: "Direta, popular, clara e sem jargões difíceis. Foco em resolver o problema rápido.",
