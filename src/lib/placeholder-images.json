@@ -17,6 +17,12 @@
       "description": "3D rendered construction truck for Coleta GYN",
       "imageUrl": "https://raw.githubusercontent.com/leosabbadin/coletagynimagens/a46147d652daff171af96b4384188609327eeecd/Gemini_Generated_Image_xjkvjgxjkvjgxjkv.png",
       "imageHint": "truck construction"
+    },
+    {
+      "id": "main-logo",
+      "description": "Logotipo oficial Coleta GYN",
+      "imageUrl": "https://raw.githubusercontent.com/leosabbadin/coletagynimagens/6b4cdce3062814cdbb09e666243e868ac3147007/COLETA%20GYN_LOGO%20VETORIZADA.png",
+      "imageHint": "company logo"
     }
   ]
 }
