@@ -66,16 +66,6 @@ export function Steps() {
         </div>
       </div>
 
-      {/* 3D Truck Image Overlap - Positioned between blue and white bars */}
-      <div className="absolute -bottom-24 right-[-5%] w-72 sm:w-96 md:w-[500px] z-30 pointer-events-none drop-shadow-[0_35px_60px_rgba(0,0,0,0.5)]">
-        <img 
-          src="https://raw.githubusercontent.com/leosabbadin/coletagynimagens/a46147d652daff171af96b4384188609327eeecd/Gemini_Generated_Image_xjkvjgxjkvjgxjkv.png"
-          alt="Caminhão Coleta GYN 3D"
-          className="w-full h-auto transform rotate-[-2deg] transition-transform duration-700 hover:rotate-0 hover:scale-105"
-          data-ai-hint="truck construction"
-        />
-      </div>
-
       {/* Organic Wave Top */}
       <div className="absolute top-0 left-0 w-full overflow-hidden leading-[0]">
         <svg viewBox="0 0 1200 120" preserveAspectRatio="none" className="relative block w-[calc(100%+1.3px)] h-[60px] fill-white">
