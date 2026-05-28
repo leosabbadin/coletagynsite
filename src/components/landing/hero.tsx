@@ -34,7 +34,7 @@ export function Hero() {
           
           {/* Headline de Alto Impacto - Texto Branco */}
           <h1 className="mb-8 text-4xl font-extrabold tracking-tight text-white sm:text-6xl lg:text-7xl max-w-5xl leading-[1.1]">
-            Sua obra em Goiânia livre de entulhos <br className="hidden sm:block" />
+            Sua obra em Goiânia e Aparecida livre de entulhos <br className="hidden sm:block" />
             <span className="text-blue-400 drop-shadow-[0_0_15px_rgba(96,165,250,0.6)]">
               sem dor de cabeça.
             </span>
@@ -85,7 +85,7 @@ export function Hero() {
                 ))}
               </div>
               <p className="text-xs sm:text-sm font-medium text-slate-200">
-                Mais de <span className="text-white font-bold">500 clientes atendidos</span> em Goiânia
+                Mais de <span className="text-white font-bold">500 clientes atendidos</span> em Goiânia e Aparecida
               </p>
             </div>
           </div>
