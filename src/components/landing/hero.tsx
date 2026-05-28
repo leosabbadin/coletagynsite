@@ -6,22 +6,23 @@ import Image from 'next/image';
 
 export function Hero() {
   const WHATSAPP_LINK = "https://wa.me/5562992723700";
-  // Versão RAW da imagem do GitHub para compatibilidade com next/image
-  const HERO_IMAGE = "https://raw.githubusercontent.com/leosabbadin/coletagynimagens/fa8460352ee795c1ac39846dc8f5daceb370ac97/Design%20sem%20nome%20(11)%20(2).png";
 
   return (
     <section className="relative min-h-[90vh] flex items-center pt-24 pb-20 overflow-hidden bg-slate-950">
-      {/* Background Image Container */}
+      {/* Background Decorativo com Jogo de Cores */}
       <div className="absolute inset-0 z-0">
-        <Image 
-          src={HERO_IMAGE}
-          alt="Obra limpa com Coleta GYN"
-          fill
-          priority
-          className="object-cover opacity-60"
-        />
-        {/* Overlay Gradiente Premium Escuro solicitado */}
-        <div className="absolute inset-0 bg-gradient-to-br from-blue-900/90 via-blue-800/80 to-orange-500/40 z-10" />
+        {/* Base Escura */}
+        <div className="absolute inset-0 bg-slate-950" />
+        
+        {/* Blobs Orgânicos para profundidade */}
+        <div className="blob animate-float-slow w-[500px] h-[500px] bg-blue-600/20 top-[-10%] left-[-10%] blur-[120px]" />
+        <div className="blob animate-float w-[400px] h-[400px] bg-orange-500/10 bottom-[10%] right-[-5%] blur-[100px]" />
+        
+        {/* Overlay Gradiente Premium solicitado */}
+        <div className="absolute inset-0 bg-gradient-to-br from-blue-900/90 via-blue-800/80 to-orange-500/30 z-10" />
+        
+        {/* Grid Sutil para textura */}
+        <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/carbon-fibre.png')] opacity-10 mix-blend-overlay z-0" />
       </div>
       
       <div className="container mx-auto px-4 relative z-20">
