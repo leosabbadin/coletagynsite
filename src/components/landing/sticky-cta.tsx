@@ -5,9 +5,11 @@ import { WhatsAppIcon } from '@/components/whatsapp-icon';
 
 export function StickyCTA() {
   const [isVisible, setIsVisible] = useState(false);
+  const [mounted, setMounted] = useState(false);
   const WHATSAPP_LINK = "https://wa.me/5562992723700";
 
   useEffect(() => {
+    setMounted(true);
     const toggleVisibility = () => {
       if (window.scrollY > 300) {
         setIsVisible(true);
@@ -20,7 +22,7 @@ export function StickyCTA() {
     return () => window.removeEventListener('scroll', toggleVisibility);
   }, []);
 
-  if (!isVisible) return null;
+  if (!mounted || !isVisible) return null;
 
   return (
     <div className="fixed bottom-6 right-6 z-[60] animate-in fade-in slide-in-from-bottom-4 duration-500">

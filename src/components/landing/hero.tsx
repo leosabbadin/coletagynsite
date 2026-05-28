@@ -1,6 +1,7 @@
 import React from 'react';
 import { Button } from '@/components/ui/button';
 import { WhatsAppIcon } from '@/components/whatsapp-icon';
+import Image from 'next/image';
 
 export function Hero() {
   const WHATSAPP_LINK = "https://wa.me/5562992723700";
@@ -37,8 +38,13 @@ export function Hero() {
           <div className="mt-16 flex flex-col items-center gap-4">
             <div className="flex -space-x-3">
               {[1, 2, 3, 4].map((i) => (
-                <div key={i} className="h-10 w-10 rounded-full border-2 border-white bg-muted overflow-hidden shadow-sm">
-                   <img src={`https://picsum.photos/seed/${i + 10}/40/40`} alt="Cliente satisfeito" />
+                <div key={i} className="h-10 w-10 rounded-full border-2 border-white bg-muted overflow-hidden shadow-sm relative">
+                   <Image 
+                    src={`https://picsum.photos/seed/${i + 10}/40/40`} 
+                    alt="Cliente satisfeito" 
+                    fill
+                    className="object-cover"
+                   />
                 </div>
               ))}
             </div>
