@@ -6,8 +6,8 @@ import Image from 'next/image';
 
 export function Hero() {
   const WHATSAPP_LINK = "https://wa.me/5562992723700";
-  // Convertendo URL do GitHub para versão raw para funcionamento correto no Next/Image
-  const HERO_IMAGE = "https://raw.githubusercontent.com/leosabbadin/coletagynimagens/48970be1dfb5eaa7bd5c1c6bb0dd0badb2155cf8/Design%20sem%20nome%20(11).png";
+  // Versão RAW da imagem do GitHub para compatibilidade com next/image
+  const HERO_IMAGE = "https://raw.githubusercontent.com/leosabbadin/coletagynimagens/fa8460352ee795c1ac39846dc8f5daceb370ac97/Design%20sem%20nome%20(11)%20(2).png";
 
   return (
     <section className="relative min-h-[90vh] flex items-center pt-24 pb-20 overflow-hidden bg-slate-950">
@@ -18,15 +18,15 @@ export function Hero() {
           alt="Obra limpa com Coleta GYN"
           fill
           priority
-          className="object-cover opacity-70"
+          className="object-cover opacity-60"
         />
-        {/* Overlay Gradiente Premium Escuro */}
+        {/* Overlay Gradiente Premium Escuro solicitado */}
         <div className="absolute inset-0 bg-gradient-to-br from-blue-900/90 via-blue-800/80 to-orange-500/40 z-10" />
       </div>
       
       <div className="container mx-auto px-4 relative z-20">
         <div className="flex flex-col items-center text-center">
-          {/* Badge de Atendimento com efeito blur */}
+          {/* Badge de Atendimento */}
           <div className="mb-8 inline-flex items-center rounded-full bg-white/10 backdrop-blur-md px-6 py-2 text-sm font-bold text-white border border-white/20 animate-bounce-subtle">
             🚀 Atendimento em Goiânia e Aparecida
           </div>
@@ -49,7 +49,7 @@ export function Hero() {
             <a href={WHATSAPP_LINK} target="_blank" rel="noopener noreferrer" className="w-full sm:w-auto">
               <Button 
                 size="lg" 
-                className="pill-button w-full h-20 px-12 text-xl sm:text-2xl font-black bg-[#f97316] hover:bg-[#ea580c] text-white shadow-[0_0_30px_rgba(249,115,22,0.6)] border-none animate-pulse transition-all duration-300"
+                className="pill-button w-full h-20 px-12 text-xl sm:text-2xl font-black bg-orange-500 hover:bg-orange-600 text-white shadow-[0_0_30px_rgba(249,115,22,0.5)] border-none animate-pulse transition-all duration-300"
               >
                 <WhatsAppIcon className="mr-3 h-8 w-8" />
                 🟠 AGENDAR COLETA PELO WHATSAPP
@@ -57,7 +57,7 @@ export function Hero() {
             </a>
           </div>
 
-          {/* Prova Social Premium */}
+          {/* Prova Social */}
           <div className="mt-16 flex flex-col items-center gap-6">
             <div className="flex flex-col items-center gap-2">
               <div className="flex gap-0.5 text-yellow-400">
